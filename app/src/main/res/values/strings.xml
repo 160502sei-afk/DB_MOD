@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Damai PKS</string>
+    <string name="brand_title">Dashboard Monitoring PKS</string>
+    <string name="brand_subtitle">Damai Group</string>
+    <string name="splash_loading">Connecting to live dashboard…</string>
+    <string name="splash_sync_note">Google Apps Script • Drive Sync</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_back">Back</string>
+    <string name="nav_reload">Reload</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_share">Share</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status & Offline -->
+    <string name="status_online">Connected</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_loading">Syncing…</string>
+    <string name="offline_title">Unable to reach dashboard</string>
+    <string name="offline_body">Check your internet connection and verify the Google Apps Script deployment is accessible, then try again.</string>
+    <string name="error_http_title">Dashboard returned an error</string>
+    <string name="error_http_body">HTTP %1$d while loading the live web app. Try reloading or open the link in your browser.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_reset">Reset Default</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_open">Open</string>
+    <string name="action_close">Close</string>
+
+    <!-- Toast / Snackbar messages -->
+    <string name="msg_url_copied">Dashboard URL copied</string>
+    <string name="msg_url_updated">Dashboard URL updated</string>
+    <string name="msg_url_invalid">Enter a valid https:// URL</string>
+    <string name="msg_cache_cleared">Cache cleared and reloaded</string>
+    <string name="msg_download_saved">Saved %1$s to Downloads</string>
+    <string name="msg_download_started">Downloading %1$s…</string>
+    <string name="msg_download_failed">Could not save %1$s</string>
+    <string name="msg_no_viewer">No app found to open this file</string>
+    <string name="msg_press_back_again">Press back again to exit</string>
+    <string name="msg_file_picker_failed">Could not open file picker</string>
+    <string name="share_chooser_title">Share Damai PKS Dashboard</string>
+    <string name="share_text">Dashboard Monitoring PKS - Damai Group\n%1$s</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">Dashboard Controls</string>
+    <string name="settings_subtitle">Live connection, display &amp; exported files</string>
+    <string name="settings_section_connection">Connection</string>
+    <string name="settings_endpoint_label">Apps Script Web App URL</string>
+    <string name="settings_edit_url">Change URL</string>
+    <string name="settings_url_dialog_title">Dashboard URL</string>
+    <string name="settings_url_dialog_hint">https://script.google.com/macros/s/…/exec</string>
+    <string name="settings_section_display">Display</string>
+    <string name="settings_zoom_label">Text &amp; UI Scale</string>
+    <string name="settings_zoom_value">%1$d%%</string>
+    <string name="settings_desktop_mode">Desktop Layout Mode</string>
+    <string name="settings_desktop_mode_desc">Show wide sidebar &amp; full tables on tablets or landscape screens</string>
+    <string name="settings_keep_screen_on">Keep Screen On</string>
+    <string name="settings_keep_screen_on_desc">Prevent sleep while monitoring mill KPIs</string>
+    <string name="settings_section_data">Storage &amp; Export</string>
+    <string name="settings_downloads_title">Saved Reports</string>
+    <string name="settings_downloads_empty">Exported Excel templates and reports will appear here.</string>
+    <string name="settings_clear_cache">Clear Cache &amp; Reload</string>
+    <string name="settings_clear_cache_desc">Refresh scripts and assets without resetting Drive data</string>
+    <string name="settings_clear_cache_confirm_title">Clear Web Cache?</string>
+    <string name="settings_clear_cache_confirm_body">Cached scripts and styles will be re-downloaded. Your Google Drive data stays untouched.</string>
+    <string name="settings_confirm_clear">Clear &amp; Reload</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_brand_logo">Damai PKS emblem</string>
+    <string name="cd_splash_bg">Midnight indigo ambient background</string>
+    <string name="cd_status_indicator">Connection status indicator</string>
+    <string name="cd_open_file">Open downloaded file</string>
+    <string name="cd_external_browser">Open in external browser</string>
+    <string name="cd_copy_url">Copy dashboard URL</string>
+    <string name="cd_offline_icon">Connection offline</string>
+    <string name="cd_desktop_icon">Desktop layout</string>
+    <string name="cd_screen_icon">Keep screen on</string>
+    <string name="cd_zoom_icon">Display scale</string>
+    <string name="cd_cache_icon">Clear cache</string>
+    <string name="cd_download_icon">Downloaded file</string>
+</resources>

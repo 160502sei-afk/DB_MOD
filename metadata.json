@@ -1,0 +1,6 @@
+{
+  "name": "Damai PKS",
+  "description": "Dashboard Monitoring PKS - Damai Group with live Google Apps Script sync, Excel upload and export, offline recovery, and display controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
